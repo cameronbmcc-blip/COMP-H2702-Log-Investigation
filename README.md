@@ -10,6 +10,8 @@ correlates activity against a provided IP watchlist (`suspicious_ips.txt`), and 
                                                                                                               
 The application is separated into four modules so parsing, analytics, reporting, and CLI and menu actions remain isolatedd and easy to maintain:
 
+*VIEW IN RAW TO SEE FILE FORMATTING*
+
 COMP_H2702_Log_Investigation/
 |--data/
 |   |-- firewall.log                         # Synthetic perimeter firewall events
