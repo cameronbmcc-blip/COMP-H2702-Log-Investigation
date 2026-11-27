@@ -1,0 +1,277 @@
+{
+    "metadata": {
+        "generated_at": "2026-11-27T17:38:53.702921",
+        "analysis_mode": "auth",
+        "tool": "COMP H2702 SOC Log Investigation Tool"
+    },
+    "prioritised_threat_findings": [
+        {
+            "ip": "203.0.113.77",
+            "risk_tier": "CRITICAL",
+            "risk_score": 95,
+            "in_watchlist": true,
+            "fw_blocked_events": 0,
+            "auth_failed_events": 17,
+            "account_locks": 0,
+            "indicators": [
+                "Listed in suspicious_ips.txt watchlist",
+                "Successful login observed after multiple failed attempts",
+                "High failed-login volume (17 attempts)"
+            ]
+        },
+        {
+            "ip": "198.51.100.23",
+            "risk_tier": "CRITICAL",
+            "risk_score": 80,
+            "in_watchlist": true,
+            "fw_blocked_events": 0,
+            "auth_failed_events": 46,
+            "account_locks": 5,
+            "indicators": [
+                "Listed in suspicious_ips.txt watchlist",
+                "Triggered 5 account lockout(s)",
+                "High failed-login volume (46 attempts)"
+            ]
+        },
+        {
+            "ip": "203.0.113.55",
+            "risk_tier": "HIGH",
+            "risk_score": 55,
+            "in_watchlist": true,
+            "fw_blocked_events": 0,
+            "auth_failed_events": 20,
+            "account_locks": 0,
+            "indicators": [
+                "Listed in suspicious_ips.txt watchlist",
+                "High failed-login volume (20 attempts)"
+            ]
+        },
+        {
+            "ip": "192.0.2.44",
+            "risk_tier": "MEDIUM",
+            "risk_score": 30,
+            "in_watchlist": true,
+            "fw_blocked_events": 0,
+            "auth_failed_events": 0,
+            "account_locks": 0,
+            "indicators": [
+                "Listed in suspicious_ips.txt watchlist"
+            ]
+        },
+        {
+            "ip": "198.51.100.18",
+            "risk_tier": "MEDIUM",
+            "risk_score": 30,
+            "in_watchlist": true,
+            "fw_blocked_events": 0,
+            "auth_failed_events": 0,
+            "account_locks": 0,
+            "indicators": [
+                "Listed in suspicious_ips.txt watchlist"
+            ]
+        },
+        {
+            "ip": "198.51.100.77",
+            "risk_tier": "MEDIUM",
+            "risk_score": 30,
+            "in_watchlist": true,
+            "fw_blocked_events": 0,
+            "auth_failed_events": 0,
+            "account_locks": 0,
+            "indicators": [
+                "Listed in suspicious_ips.txt watchlist"
+            ]
+        },
+        {
+            "ip": "203.0.113.12",
+            "risk_tier": "MEDIUM",
+            "risk_score": 30,
+            "in_watchlist": true,
+            "fw_blocked_events": 0,
+            "auth_failed_events": 0,
+            "account_locks": 0,
+            "indicators": [
+                "Listed in suspicious_ips.txt watchlist"
+            ]
+        },
+        {
+            "ip": "203.0.113.90",
+            "risk_tier": "MEDIUM",
+            "risk_score": 30,
+            "in_watchlist": true,
+            "fw_blocked_events": 0,
+            "auth_failed_events": 0,
+            "account_locks": 0,
+            "indicators": [
+                "Listed in suspicious_ips.txt watchlist"
+            ]
+        }
+    ],
+    "malformed_records": {
+        "authentication": [
+            {
+                "line_number": 249,
+                "reason": "Blank key or value in: user=",
+                "raw": "2026-10-14 09:00:00 LOGIN_FAILED user= src=198.51.100.88 host=web01 method=password"
+            },
+            {
+                "line_number": 424,
+                "reason": "Invalid source IP: not_an_ip",
+                "raw": "2026-10-16 10:00:00 LOGIN_FAILED user=admin src=not_an_ip host=vpn01 method=password"
+            },
+            {
+                "line_number": 432,
+                "reason": "Unknown auth event: UNKNOWN",
+                "raw": "2026-10-16 11:30:00 UNKNOWN user=bob src=192.168.1.22 host=app01 method=password"
+            },
+            {
+                "line_number": 518,
+                "reason": "Wrong number of fields (expected 7, got 3)",
+                "raw": "MALFORMED AUTH LINE"
+            },
+            {
+                "line_number": 519,
+                "reason": "Bad timestamp: 2026-10-15 BADTIME",
+                "raw": "2026-10-15 BADTIME LOGIN_SUCCESS user=alice src=192.168.1.20 host=web01 method=sso"
+            }
+        ]
+    },
+    "authentication_summary": {
+        "valid_events": 514,
+        "malformed_events": 5,
+        "login_success_count": 313,
+        "login_failed_count": 163,
+        "account_locked_count": 5,
+        "logout_count": 33,
+        "top_failed_ips": [
+            [
+                "198.51.100.23",
+                46
+            ],
+            [
+                "203.0.113.55",
+                20
+            ],
+            [
+                "203.0.113.77",
+                17
+            ],
+            [
+                "192.168.1.20",
+                4
+            ],
+            [
+                "192.168.1.30",
+                3
+            ],
+            [
+                "10.0.0.25",
+                3
+            ],
+            [
+                "10.0.0.14",
+                3
+            ],
+            [
+                "10.0.0.19",
+                3
+            ],
+            [
+                "192.168.1.31",
+                3
+            ],
+            [
+                "10.0.0.21",
+                3
+            ]
+        ],
+        "top_targeted_users": [
+            [
+                "admin",
+                52
+            ],
+            [
+                "svc_backup",
+                28
+            ],
+            [
+                "root",
+                15
+            ],
+            [
+                "bob",
+                14
+            ],
+            [
+                "carol",
+                14
+            ],
+            [
+                "david",
+                12
+            ],
+            [
+                "alice",
+                12
+            ],
+            [
+                "administrator",
+                9
+            ],
+            [
+                "student",
+                7
+            ]
+        ],
+        "locked_events": [
+            {
+                "timestamp": "2026-10-12 17:00:00",
+                "event": "ACCOUNT_LOCKED",
+                "user": "admin",
+                "src": "198.51.100.23",
+                "host": "vpn01",
+                "method": "password"
+            },
+            {
+                "timestamp": "2026-10-13 17:00:00",
+                "event": "ACCOUNT_LOCKED",
+                "user": "admin",
+                "src": "198.51.100.23",
+                "host": "vpn01",
+                "method": "password"
+            },
+            {
+                "timestamp": "2026-10-14 17:00:00",
+                "event": "ACCOUNT_LOCKED",
+                "user": "admin",
+                "src": "198.51.100.23",
+                "host": "vpn01",
+                "method": "password"
+            },
+            {
+                "timestamp": "2026-10-15 17:00:00",
+                "event": "ACCOUNT_LOCKED",
+                "user": "admin",
+                "src": "198.51.100.23",
+                "host": "vpn01",
+                "method": "password"
+            },
+            {
+                "timestamp": "2026-10-16 17:00:00",
+                "event": "ACCOUNT_LOCKED",
+                "user": "admin",
+                "src": "198.51.100.23",
+                "host": "vpn01",
+                "method": "password"
+            }
+        ],
+        "suspected_compromises": [
+            {
+                "src": "203.0.113.77",
+                "user": "admin",
+                "failed_attempts": 17,
+                "successful_logins": 1
+            }
+        ]
+    }
+}

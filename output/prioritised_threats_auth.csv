@@ -1,0 +1,9 @@
+ip,risk_tier,risk_score,in_watchlist,fw_blocked_events,auth_failed_events,account_locks,indicators
+203.0.113.77,CRITICAL,95,True,0,17,0,Listed in suspicious_ips.txt watchlist | Successful login observed after multiple failed attempts | High failed-login volume (17 attempts)
+198.51.100.23,CRITICAL,80,True,0,46,5,Listed in suspicious_ips.txt watchlist | Triggered 5 account lockout(s) | High failed-login volume (46 attempts)
+203.0.113.55,HIGH,55,True,0,20,0,Listed in suspicious_ips.txt watchlist | High failed-login volume (20 attempts)
+192.0.2.44,MEDIUM,30,True,0,0,0,Listed in suspicious_ips.txt watchlist
+198.51.100.18,MEDIUM,30,True,0,0,0,Listed in suspicious_ips.txt watchlist
+198.51.100.77,MEDIUM,30,True,0,0,0,Listed in suspicious_ips.txt watchlist
+203.0.113.12,MEDIUM,30,True,0,0,0,Listed in suspicious_ips.txt watchlist
+203.0.113.90,MEDIUM,30,True,0,0,0,Listed in suspicious_ips.txt watchlist
