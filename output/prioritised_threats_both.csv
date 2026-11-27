@@ -1,0 +1,11 @@
+ip,risk_tier,risk_score,in_watchlist,fw_blocked_events,auth_failed_events,account_locks,indicators
+203.0.113.77,CRITICAL,120,True,23,17,0,Listed in suspicious_ips.txt watchlist | Successful login observed after multiple failed attempts | High failed-login volume (17 attempts) | Port scan behavior (5 distinct blocked ports)
+198.51.100.23,CRITICAL,85,True,1,46,5,Listed in suspicious_ips.txt watchlist | Triggered 5 account lockout(s) | High failed-login volume (46 attempts) | Firewall blocks recorded (1 events)
+203.0.113.55,CRITICAL,75,True,78,20,0,Listed in suspicious_ips.txt watchlist | High failed-login volume (20 attempts) | Repeated firewall blocks (78 events)
+203.0.113.90,HIGH,55,True,20,0,0,Listed in suspicious_ips.txt watchlist | Port scan behavior (20 distinct blocked ports)
+198.51.100.77,HIGH,50,True,22,0,0,Listed in suspicious_ips.txt watchlist | Repeated firewall blocks (22 events)
+198.51.100.18,MEDIUM,35,True,1,0,0,Listed in suspicious_ips.txt watchlist | Firewall blocks recorded (1 events)
+192.0.2.44,MEDIUM,30,True,0,0,0,Listed in suspicious_ips.txt watchlist
+203.0.113.12,MEDIUM,30,True,0,0,0,Listed in suspicious_ips.txt watchlist
+192.168.1.34,MEDIUM,25,False,5,1,0,Port scan behavior (5 distinct blocked ports)
+192.168.1.40,MEDIUM,25,False,5,1,0,Port scan behavior (5 distinct blocked ports)
